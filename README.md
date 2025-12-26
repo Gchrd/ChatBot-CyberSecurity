@@ -117,7 +117,7 @@ ChatBot/
 
 ---
 
-## 🚀 Instalasi
+## Instalasi
 
 ### Prerequisites
 
@@ -165,7 +165,7 @@ ChatBot/
 
 ---
 
-## 📚 Dokumentasi
+## Dokumentasi
 
 ### Knowledge Base
 
@@ -191,7 +191,7 @@ Chatbot dilatih menggunakan materi dari 7 PDF kuliah Cybersecurity (IF571):
 
 ---
 
-## 🌐 Deployment
+## Deployment
 
 ### Hugging Face Spaces
 
@@ -203,7 +203,7 @@ Aplikasi di-deploy ke [Hugging Face Spaces](https://huggingface.co/spaces/Gchrd/
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Richard G**  
 Universitas Multimedia Nusantara  
@@ -213,7 +213,7 @@ Semester Gasal 2024/2025
 ---
 
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 - [Langflow](https://www.langflow.org/) - Visual framework for RAG prototyping
 - [Gradio](https://gradio.app/) - Frontend framework
@@ -223,8 +223,3 @@ Semester Gasal 2024/2025
 
 ---
 
-<div align="center">
-
-**⭐ Star this repo if you find it helpful! ⭐**
-
-</div>
